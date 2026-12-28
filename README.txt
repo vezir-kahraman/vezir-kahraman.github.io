@@ -19,3 +19,5 @@ Before public deployment, obtain the professor's approval for the site title, te
 Profile image: vezir-hoca-profile.webp (used by index.html; keep it in the repository root).
 
 Homepage portrait: circular, approximately 320 x 320 px on desktop (260 px on smaller screens). Keep vezir-hoca-profile.webp in the repository root alongside index.html and styles.css.
+
+Homepage restored with overview metrics, research areas, selected publications, and project highlights. Homepage portrait is 340px circular on desktop and 280px on smaller screens.
