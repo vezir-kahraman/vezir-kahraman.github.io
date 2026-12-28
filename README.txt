@@ -17,3 +17,5 @@ The Publications page shows 25 selected recent AVESİS records; the official AVE
 Before public deployment, obtain the professor's approval for the site title, text, portrait, and contact details.
 
 Profile image: vezir-hoca-profile.webp (used by index.html; keep it in the repository root).
+
+Homepage portrait: circular, approximately 320 x 320 px on desktop (260 px on smaller screens). Keep vezir-hoca-profile.webp in the repository root alongside index.html and styles.css.

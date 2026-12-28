@@ -32,7 +32,8 @@ h3{font-size:17px;line-height:1.4;color:var(--navy);margin:0 0 7px}.intro{color:
 @media(max-width:620px){.wrap{width:min(var(--max),calc(100% - 30px))}.nav{display:block}.navlinks{margin-top:10px}.navlinks a{font-size:12px}.hero{padding:47px 0}.section{padding:45px 0}.grid2,.grid3,.pub-list,.project-list{grid-template-columns:1fr}.timeline-item{grid-template-columns:1fr;gap:3px}.pagehead h1{font-size:34px}}
 
 
-/* Compact circular portrait in the home-page hero */
+
+/* Large circular faculty portrait in homepage hero */
 .hero .portrait {
   min-height: 0 !important;
   height: auto !important;
@@ -43,19 +44,29 @@ h3{font-size:17px;line-height:1.4;color:var(--navy);margin:0 0 7px}.intro{color:
   align-items: center !important;
   justify-content: center !important;
 }
-.hero .portrait img.portrait-photo {
+.hero .portrait-photo {
   display: block !important;
-  width: 112px !important;
-  height: 112px !important;
-  min-width: 112px !important;
-  min-height: 112px !important;
-  max-width: 112px !important;
-  max-height: 112px !important;
+  width: 320px !important;
+  height: 320px !important;
+  min-width: 320px !important;
+  min-height: 320px !important;
+  max-width: min(320px, 72vw) !important;
+  max-height: min(320px, 72vw) !important;
   aspect-ratio: 1 / 1 !important;
   object-fit: cover !important;
-  object-position: center 20% !important;
+  object-position: center 18% !important;
   border-radius: 50% !important;
-  border: 3px solid #fff !important;
+  border: 5px solid #fff !important;
   outline: 1px solid #d9e2ec !important;
-  box-shadow: 0 5px 16px rgba(16,42,67,.12) !important;
+  box-shadow: 0 10px 30px rgba(16,42,67,.14) !important;
+}
+@media (max-width: 850px) {
+  .hero .portrait-photo {
+    width: 260px !important;
+    height: 260px !important;
+    min-width: 260px !important;
+    min-height: 260px !important;
+    max-width: min(260px, 72vw) !important;
+    max-height: min(260px, 72vw) !important;
+  }
 }
