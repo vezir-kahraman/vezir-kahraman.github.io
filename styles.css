@@ -30,3 +30,7 @@ h3{font-size:17px;line-height:1.4;color:var(--navy);margin:0 0 7px}.intro{color:
 .footer{padding:21px 0;color:var(--muted);font-size:12px}.footrow{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
 @media(max-width:940px){.nav{padding:12px 0;align-items:flex-start}.navlinks{gap:10px}.hero-grid{grid-template-columns:1fr;gap:25px}.metrics{grid-template-columns:repeat(2,1fr)}.grid3{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:620px){.wrap{width:min(var(--max),calc(100% - 30px))}.nav{display:block}.navlinks{margin-top:10px}.navlinks a{font-size:12px}.hero{padding:47px 0}.section{padding:45px 0}.grid2,.grid3,.pub-list,.project-list{grid-template-columns:1fr}.timeline-item{grid-template-columns:1fr;gap:3px}.pagehead h1{font-size:34px}}
+
+/* Circular faculty portrait */
+.portrait{border:0;background:transparent;min-height:0;padding:0}
+.portrait-photo{width:min(270px,72vw);height:min(270px,72vw);aspect-ratio:1/1;display:block;object-fit:cover;object-position:center 23%;border-radius:50%;border:5px solid #fff;box-shadow:0 10px 32px rgba(16,42,67,.16);outline:1px solid #d9e2ec}
