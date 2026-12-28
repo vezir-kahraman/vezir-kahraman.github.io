@@ -31,6 +31,31 @@ h3{font-size:17px;line-height:1.4;color:var(--navy);margin:0 0 7px}.intro{color:
 @media(max-width:940px){.nav{padding:12px 0;align-items:flex-start}.navlinks{gap:10px}.hero-grid{grid-template-columns:1fr;gap:25px}.metrics{grid-template-columns:repeat(2,1fr)}.grid3{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:620px){.wrap{width:min(var(--max),calc(100% - 30px))}.nav{display:block}.navlinks{margin-top:10px}.navlinks a{font-size:12px}.hero{padding:47px 0}.section{padding:45px 0}.grid2,.grid3,.pub-list,.project-list{grid-template-columns:1fr}.timeline-item{grid-template-columns:1fr;gap:3px}.pagehead h1{font-size:34px}}
 
-/* Circular faculty portrait */
-.portrait{border:0;background:transparent;min-height:0;padding:0}
-.portrait-photo{width:160px;height:160px;max-width:58vw;max-height:58vw;aspect-ratio:1/1;display:block;object-fit:cover;object-position:center 23%;border-radius:50%;border:4px solid #fff;box-shadow:0 8px 24px rgba(16,42,67,.14);outline:1px solid #d9e2ec}
+
+/* Compact circular portrait in the home-page hero */
+.hero .portrait {
+  min-height: 0 !important;
+  height: auto !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+}
+.hero .portrait img.portrait-photo {
+  display: block !important;
+  width: 112px !important;
+  height: 112px !important;
+  min-width: 112px !important;
+  min-height: 112px !important;
+  max-width: 112px !important;
+  max-height: 112px !important;
+  aspect-ratio: 1 / 1 !important;
+  object-fit: cover !important;
+  object-position: center 20% !important;
+  border-radius: 50% !important;
+  border: 3px solid #fff !important;
+  outline: 1px solid #d9e2ec !important;
+  box-shadow: 0 5px 16px rgba(16,42,67,.12) !important;
+}
